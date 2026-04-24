@@ -1,0 +1,163 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+body {
+  background-color: rgb(246, 244, 242);
+}
+
+body.sombre-body {
+  color: white;
+  background-color: rgba(0, 0, 0, 0.836);
+}
+
+header {
+  
+  min-width: 100%;
+  background: linear-gradient(65deg, #0f295d, #2186ae, #aee6f9);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 20px;
+  padding: 1px 2px;
+}
+header.sombre-header {
+
+  
+}
+.gauche {
+  margin: 20px;
+  display: flex;
+  justify-content: flex-start;
+}
+
+ul {
+  font-size: 20px;
+  gap: 30px;
+  display: flex;
+  margin: 20px;
+  margin-left: auto;
+  font-weight: bold;
+}
+
+li {
+  transition: transform 0.3s ease;
+}
+
+li:hover {
+  transform: scale(0.9);
+}
+
+.produit {
+  margin: 30px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 10px;
+  place-items: center;
+}
+
+.produit .cart {
+  width: auto;
+  margin: auto;
+  background-color: white;
+  border-radius: 4%;
+
+  box-shadow: 0px 5px 9px rgba(105, 103, 103, 0.9);
+  padding: 20px;
+
+  transition: transform 0.3s ease;
+}
+
+.cart:hover {
+  transform: scale(1);
+}
+
+.profil {
+  width: 200px;
+  height: 150px;
+  display: block;
+}
+
+footer {
+  background: #a8a5a8;
+  color: white;
+  text-align: center;
+  padding: 30px;
+  margin-top: 50px;
+}
+
+.nom {
+  font-size: 1.4rem;
+  font-weight: 600;
+
+  color: #333;
+}
+.prix {
+  font-size: 1.2rem;
+  color: #10f308;
+  font-weight: bold;
+}
+.description {
+  font-size: 25px;
+  color: #000000;
+  font-style: italic;
+}
+
+.categorie {
+  display: inline-block;
+  background-color: #dad6d6;
+  color: #000000;
+  font-size: 0.85rem;
+  padding: 6px 12px;
+  border-radius: 30px;
+  margin-top: 5px;
+  text-transform: uppercase;
+  font-weight: bold;
+}
+s .text {
+  text-align: left;
+}
+.barer {
+  font-size: 15px;
+  font-weight: bolder;
+  color: red;
+  text-decoration: line-through;
+  text-decoration-color: rgb(0, 0, 0);
+}
+.logo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100px;
+  height: auto;
+}
+
+.recherche {
+  text-align: center;
+  padding: 8px;
+  font-size: 16px;
+  border: 1px #ffffff;
+  border-radius: 16px;
+  margin: 20px 1px;
+  width: 50%;
+}
+button {
+  background-color: #0b57a9;
+  border: none;
+  color: white;
+  padding: 8px 12px;
+  border-radius: 45%;
+  cursor: pointer;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
